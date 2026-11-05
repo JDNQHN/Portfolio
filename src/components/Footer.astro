@@ -1,0 +1,73 @@
+---
+// Contact details at the bottom of the page. The links open the visitor's
+// phone dialler or email app directly.
+---
+
+<footer class="footer">
+  <h2 class="footer-title">Get in touch</h2>
+  <ul class="contacts">
+    <li>
+      <span class="label">Telephone</span>
+      <a href="tel:+85266577980">+852 6657 7980</a>
+    </li>
+    <li>
+      <span class="label">Email</span>
+      <a href="mailto:jaydenztc@gmail.com">jaydenztc@gmail.com</a>
+    </li>
+  </ul>
+</footer>
+
+<style>
+  /* A black band to bookend the yellow name banner at the top. The negative
+     side and bottom margins cancel the browser's default 8px body margin so
+     it runs edge to edge. */
+  .footer {
+    background: #111;
+    color: white;
+    margin: 0 -8px -8px;
+    padding: 40px 16px 48px;
+    text-align: center;
+    border-top: 6px solid #F9CB40;
+  }
+  .footer-title {
+    margin: 0 0 20px;
+    font-family: 'Bebas Neue', 'Arial Narrow', sans-serif;
+    font-weight: normal;
+    font-size: 40px;
+    letter-spacing: 0.04em;
+    color: #F9CB40;
+  }
+  .contacts {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px 56px;
+  }
+  .contacts li {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .label {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    opacity: 0.7;
+  }
+  .contacts a {
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.15s ease, color 0.15s ease;
+  }
+  .contacts a:hover,
+  .contacts a:focus-visible {
+    color: #F9CB40;
+    border-bottom-color: #F9CB40;
+  }
+</style>
